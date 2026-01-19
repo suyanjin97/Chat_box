@@ -1,3 +1,7 @@
+/**
+ * 该文件已废弃（采用了新的配置入口），请使用 `src/renderer/routes/settings/chatbox-ai.tsx` 文件代替
+ */
+
 import { Stack, Transition } from '@mantine/core'
 import { type ModelProvider, ModelProviderEnum } from '@shared/types'
 import { createFileRoute } from '@tanstack/react-router'
